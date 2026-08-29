@@ -104,14 +104,3 @@ python app.py
 * Mobile responsiveness
 
 ---
-
-## 👨‍💻 Author
-
-**Uzair Khan**
-Computer Science Student – IBA Sukkur
-
----
-
-## 📌 Note
-
-This project was developed as a **Final Year Project (FYP)** and demonstrates the integration of multiple AI technologies into a single platform.
